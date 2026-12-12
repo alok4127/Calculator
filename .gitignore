@@ -1,0 +1,6 @@
+GUICalculator/build/
+GUICalculator/target/
+*.class
+*.jar
+.idea/
+.vscode/
